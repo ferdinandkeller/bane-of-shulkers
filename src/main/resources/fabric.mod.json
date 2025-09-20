@@ -1,0 +1,34 @@
+{
+	"schemaVersion": 1,
+	"id": "bane-of-shulkers",
+	"version": "${version}",
+	"name": "Bane of Shulkers",
+	"description": "Squash Shulkers like bugs! Now BoA works on Shulkers.",
+	"authors": [
+        {
+            "name":  "Ferdinand Keller",
+            "contact": {
+                "email": "ferdinand.keller@proton.me",
+                "homepage": "https://ferdinandkeller.dev"
+            }
+        }
+	],
+	"contact": {
+        "homepage": "https://modrinth.com/mod/bane-of-shulkers",
+        "sources": "https://github.com/ferdinandkeller/bane-of-shulkers",
+        "issues": "https://github.com/ferdinandkeller/bane-of-shulkers/issues"
+	},
+	"license": "MIT",
+	"icon": "assets/bane-of-shulkers/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"dev.ferdinandkeller.baneofshulkers.BaneOfShulkers"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.17.2",
+		"minecraft": ">=1.21 <=1.21.8",
+		"java": ">=21"
+	}
+}
